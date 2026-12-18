@@ -66,4 +66,4 @@ For the full list of issues I hit while setting this up and how each was solved,
 
 ## About this project
 
-I built this to learn how MCP connects AI applications to external systems, from a support and testing point of view. The starting code was written with help from Claude. I then ran it, tested every tool (including error cases) in MCP Inspector, connected it to Claude Desktop, debugged the setup issues, and added the `get_historical_rate` tool myself.
+I set this up to learn how MCP connects AI applications to external systems, from a support and testing point of view. The code, including the historical rate tool, was written with Claude. My part was the hands-on work: installing and running the server, testing every tool in MCP Inspector (including error cases), connecting it to Claude Desktop, working through each setup issue, and documenting them in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
